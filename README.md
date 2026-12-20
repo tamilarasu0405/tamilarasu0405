@@ -11,12 +11,17 @@ I'm interested in building practical projects in artificial intelligence, data s
 - Machine learning
 - Computer vision and image processing
 
+## Tools used in projects
+
+Python · pandas · scikit-learn · OpenCV · Matplotlib · Google Colab
+
 ## 📂 Featured projects
 
 | Project | Focus |
 | --- | --- |
 | [EBPL-PROJECT](https://github.com/tamilarasu0405/EBPL-PROJECT) | Data science project documentation and phase-wise work |
 | [Color-detection](https://github.com/tamilarasu0405/Color-detection) | Exploring color identification from visual input |
+| [AI Data Science Portfolio](https://github.com/tamilarasu0405/ai-data-science-portfolio) | Portfolio website with an interactive Naive Bayes sentiment demo |
 
 ## 🔗 Connect
 
