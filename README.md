@@ -25,6 +25,6 @@ Python · pandas · scikit-learn · OpenCV · Matplotlib · Google Colab
 
 ## 🔗 Connect
 
-- Portfolio and live AI demo: [Visit website](https://tamilarasu0405.github.io/ai-data-science-portfolio/)
+I share my AI and Data Science projects on my [portfolio website](https://tamilarasu0405.github.io/ai-data-science-portfolio/).
 
-- GitHub: [@tamilarasu0405](https://github.com/tamilarasu0405)
+GitHub: [@tamilarasu0405](https://github.com/tamilarasu0405)
