@@ -2,10 +2,11 @@
 
 **B.Tech Artificial Intelligence & Data Science Student**
 
-I'm interested in building practical projects in data science, machine learning, and computer vision. This profile showcases my learning and project work.
+I'm interested in building practical projects in artificial intelligence, data science, machine learning, and computer vision. This profile showcases my learning and project work.
 
 ## Areas of interest
 
+- Artificial intelligence (AI)
 - Data science and data analysis
 - Machine learning
 - Computer vision and image processing
